@@ -1,0 +1,12 @@
+pdfplumber
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+python-multipart
+streamlit
+python-dotenv
+openai
+requests
+pytest
+httpx
